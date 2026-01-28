@@ -1,0 +1,14 @@
+PATCH: 0084
+PATCH0080 STABILITY FIX - no functional change beyond 79C; prepared for backend AgentLink fix.
+
+
+[PATCH 0081] WEB: Institutional Admin Upload + Multi-Agent Knowledge Linking + Agent Links (admin UI)
+
+
+[PATCH 0082] WEB: Admin Links button + Agent-to-Agent delegate UI; RAG summary fallback.
+
+
+[PATCH 0083] WEB: Delegate now sends source_agent_id; Admin links supports delegate.
+
+
+[PATCH 0084] WEB HOTFIX: unchanged from PATCH83; compatible with API PATCH84.
